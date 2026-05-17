@@ -19,8 +19,10 @@ const getUser = async (req, res) => {
 }
 
 const getAccount = async (req, res) => {
-
-    return res.status(200).json(req.user)
+    return res.status(200).json({
+        EC: 0,
+        user: req.user
+    });
 }
 
 const sendResetPasswordEmail = async (req, res) => {
